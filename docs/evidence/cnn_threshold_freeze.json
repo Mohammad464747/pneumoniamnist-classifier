@@ -1,0 +1,56 @@
+{
+  "revision": "cnn-threshold-source-specificity-v1",
+  "code_sha256": "a1674c76356b3eeac35175f21b4baf457eeda2c74870f2ab5a009f1012ad606d",
+  "reference_sha256": "06816b96a8151ef1d29474711d4ef78e49071ea82060d8148cdb0f2ac1107d34",
+  "tta_freeze_sha256": "b48809727d90553d530218fb1d2d59104cd3ed1b577fff69c9518085ccd122ea",
+  "dataset_md5": "28209eda62fecd6e6a2d98b1501bb15f",
+  "seed": 42,
+  "configuration": {
+    "views": [
+      "brighten",
+      "darken"
+    ],
+    "weight": 0.15
+  },
+  "grid": {
+    "minimum": 0,
+    "maximum": 1,
+    "step": 0.001
+  },
+  "rule": "Maximize validation true positives subject to at least as many true negatives as both original and averaged CNNs at 0.50. Break ties with the smallest threshold.",
+  "admissible_cutoffs": 513,
+  "validation": {
+    "normal": 135,
+    "pneumonia": 381,
+    "reference": {
+      "threshold": 0.5,
+      "true_negative": 126,
+      "false_positive": 9,
+      "specificity": 0.9333333333333333,
+      "false_negative": 11,
+      "true_positive": 370,
+      "sensitivity": 0.9711286089238845,
+      "balanced_accuracy": 0.952230971128609
+    },
+    "averaged_050": {
+      "threshold": 0.5,
+      "true_negative": 126,
+      "false_positive": 9,
+      "specificity": 0.9333333333333333,
+      "false_negative": 11,
+      "true_positive": 370,
+      "sensitivity": 0.9711286089238845,
+      "balanced_accuracy": 0.952230971128609
+    },
+    "selected": {
+      "threshold": 0.488,
+      "true_negative": 126,
+      "false_positive": 9,
+      "specificity": 0.9333333333333333,
+      "false_negative": 11,
+      "true_positive": 370,
+      "sensitivity": 0.9711286089238845,
+      "balanced_accuracy": 0.952230971128609
+    }
+  }
+}

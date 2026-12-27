@@ -1,0 +1,59 @@
+{
+  "protocol": "Alternating CLI subprocesses, three runs each; peak sampled at 40 ms; bundled dataset; CPU only.",
+  "cpu": "Intel Core i7-9750H",
+  "os": "win32",
+  "threads": 2,
+  "previous_zip_sha256": "e7ba335868652566a1a74456ffd17b0469b3070c05ae716626dd1269dd8c960b",
+  "runs": [
+    {
+      "version": "previous",
+      "run": 1,
+      "wall_seconds": 27.626147500000116,
+      "peak_working_set_mib": 480.1796875
+    },
+    {
+      "version": "updated",
+      "run": 1,
+      "wall_seconds": 26.474420999999893,
+      "peak_working_set_mib": 474.56640625
+    },
+    {
+      "version": "previous",
+      "run": 2,
+      "wall_seconds": 26.419674699999632,
+      "peak_working_set_mib": 433.6015625
+    },
+    {
+      "version": "updated",
+      "run": 2,
+      "wall_seconds": 27.24968649999937,
+      "peak_working_set_mib": 459.9140625
+    },
+    {
+      "version": "previous",
+      "run": 3,
+      "wall_seconds": 28.67494010000064,
+      "peak_working_set_mib": 450.07421875
+    },
+    {
+      "version": "updated",
+      "run": 3,
+      "wall_seconds": 27.662627800000337,
+      "peak_working_set_mib": 440.11328125
+    }
+  ],
+  "summary": {
+    "previous": {
+      "median_wall_seconds": 27.626147500000116,
+      "median_peak_working_set_mib": 450.07421875
+    },
+    "updated": {
+      "median_wall_seconds": 27.24968649999937,
+      "median_peak_working_set_mib": 459.9140625
+    }
+  },
+  "updated_change_percent": {
+    "median_wall_seconds": -1.3626981467493526,
+    "median_peak_working_set_mib": 2.1862713614942075
+  }
+}

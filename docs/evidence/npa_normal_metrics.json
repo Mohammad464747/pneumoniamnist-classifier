@@ -1,0 +1,88 @@
+{
+  "dataset": "Neonatal Pulmonary Ailment (NPA), public Normal archive",
+  "provider": "Women and Children's Medical Center of Hainan Province, China",
+  "study_doi": "10.1038/s41598-026-40740-y",
+  "source_repository": "https://github.com/wu-jia-huan/Neonatal-Pulmonary-Ailment-Dataset1",
+  "source_commit": "555d1abce21ca5eaefd6205cecbac979b2b44970",
+  "archive_git_blob": "6a2b2682755ae0bf49e9f55ce7357491789108af",
+  "archive_sha256": "c364a1ad54270054a884540a1fb38c896fbc55f12c9923310cf36af0c743a145",
+  "population": "Bedside chest radiographs acquired in the first 28 days after birth",
+  "scope": "Normal controls only; positive labels in NPA are different clinical endpoints.",
+  "frozen_model_sha256": "06816b96a8151ef1d29474711d4ef78e49071ea82060d8148cdb0f2ac1107d34",
+  "model_revision": "official-reference-v1",
+  "preprocessing": "Stored image pixels, grayscale, center square crop, bicubic resize to 28x28, divide by 255.",
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 42,
+    "unit": "distinct image input"
+  },
+  "archive_image_counts_by_extension": {
+    ".png": 125
+  },
+  "exclusions": {
+    "unreadable_or_unsupported": 0,
+    "exact_internal_input_overlap": 0,
+    "exact_bdcxr_input_overlap": 0,
+    "exact_duplicate_input": 0
+  },
+  "eligible_normal": 125,
+  "ordered_normal_inputs_sha256": "e2632ca3e5a966a4eab9af70cfb7790402e437b3886220dae3bbebd7b16249ad",
+  "bdcxr_cohort_sha256": "a4f40f890ac53f71aa8a5770da51e0aadc3af39593febc30dd63ad23863f526c",
+  "results": {
+    "Logistic regression": {
+      "threshold": 0.5,
+      "correct_normal": 25,
+      "false_positive": 100,
+      "specificity": 0.2,
+      "specificity_wilson_interval_95": [
+        0.13929930824520925,
+        0.27858992797978666
+      ],
+      "false_positive_rate": 0.8,
+      "normal_score_quartiles": [
+        0.5868506838027869,
+        0.8924576085204198,
+        0.9884376393385816
+      ],
+      "bdcxr_correct_normal": 343,
+      "bdcxr_false_positive": 537,
+      "bdcxr_specificity": 0.38977272727272727,
+      "specificity_difference_vs_bdcxr": -0.18977272727272726,
+      "specificity_difference_interval_95": [
+        -0.264025,
+        -0.1111318181818182
+      ]
+    },
+    "Small CNN": {
+      "threshold": 0.5,
+      "correct_normal": 12,
+      "false_positive": 113,
+      "specificity": 0.096,
+      "specificity_wilson_interval_95": [
+        0.05577122611489426,
+        0.16031961200143352
+      ],
+      "false_positive_rate": 0.904,
+      "normal_score_quartiles": [
+        0.8319398760795593,
+        0.9437731504440308,
+        0.9946014881134033
+      ],
+      "bdcxr_correct_normal": 315,
+      "bdcxr_false_positive": 565,
+      "bdcxr_specificity": 0.35795454545454547,
+      "specificity_difference_vs_bdcxr": -0.26195454545454544,
+      "specificity_difference_interval_95": [
+        -0.3177738636363636,
+        -0.20045227272727273
+      ]
+    }
+  },
+  "paired_comparison": {
+    "cnn_minus_logistic_specificity": -0.104,
+    "interval_95": [
+      -0.176,
+      -0.04
+    ]
+  }
+}

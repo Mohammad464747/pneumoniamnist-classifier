@@ -1,0 +1,743 @@
+{
+  "threshold": 0.5,
+  "bootstrap_replicates": 2000,
+  "freeze": {
+    "revision": "source-local-contrast-v1",
+    "dataset_md5": "28209eda62fecd6e6a2d98b1501bb15f",
+    "seed": 42,
+    "train_count": 4708,
+    "validation_count": 516,
+    "reference_sha256": "06816b96a8151ef1d29474711d4ef78e49071ea82060d8148cdb0f2ac1107d34",
+    "candidate_sha256": "af00f0d935504e5172f910cbc2e3fa40bb1c93324d0209fc19558486a9b6f57a",
+    "code_sha256": "70687578c6d8a9dd658b7555a97d7815caa1384862c1d6c07907ec674f0c67c6",
+    "max_epochs": 12,
+    "checkpoint": {
+      "epoch": 12,
+      "balanced_accuracy": 0.950811704092544,
+      "images": 1548
+    },
+    "threshold": 0.5,
+    "train_perturbations": [
+      [
+        0.75,
+        0.85,
+        0.04,
+        1,
+        -1,
+        0
+      ],
+      [
+        1.4,
+        1.05,
+        -0.04,
+        2,
+        1,
+        0
+      ]
+    ],
+    "validation_perturbations": [
+      [
+        0.85,
+        0.8,
+        0.09,
+        0,
+        0,
+        0
+      ],
+      [
+        1.2,
+        1.08,
+        -0.07,
+        1,
+        0,
+        1
+      ]
+    ],
+    "source_validation": {
+      "reference": {
+        "Logistic regression": [
+          {
+            "balanced_accuracy": 0.9302420530766988,
+            "sensitivity": 0.979002624671916,
+            "specificity": 0.8814814814814815,
+            "roc_auc": 0.9914260717410324,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                119,
+                16
+              ],
+              [
+                8,
+                373
+              ]
+            ]
+          },
+          {
+            "balanced_accuracy": 0.9132691746864975,
+            "sensitivity": 0.989501312335958,
+            "specificity": 0.837037037037037,
+            "roc_auc": 0.9911149995139497,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                113,
+                22
+              ],
+              [
+                4,
+                377
+              ]
+            ]
+          },
+          {
+            "balanced_accuracy": 0.8616506270049578,
+            "sensitivity": 0.9973753280839895,
+            "specificity": 0.725925925925926,
+            "roc_auc": 0.9715952172645086,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                98,
+                37
+              ],
+              [
+                1,
+                380
+              ]
+            ]
+          }
+        ],
+        "Small CNN": [
+          {
+            "balanced_accuracy": 0.952230971128609,
+            "sensitivity": 0.9711286089238845,
+            "specificity": 0.9333333333333333,
+            "roc_auc": 0.9910372314571789,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                126,
+                9
+              ],
+              [
+                11,
+                370
+              ]
+            ]
+          },
+          {
+            "balanced_accuracy": 0.926771653543307,
+            "sensitivity": 0.9868766404199475,
+            "specificity": 0.8666666666666667,
+            "roc_auc": 0.9895013123359581,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                117,
+                18
+              ],
+              [
+                5,
+                376
+              ]
+            ]
+          },
+          {
+            "balanced_accuracy": 0.8566345873432488,
+            "sensitivity": 0.994750656167979,
+            "specificity": 0.7185185185185186,
+            "roc_auc": 0.9791581607854574,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                97,
+                38
+              ],
+              [
+                2,
+                379
+              ]
+            ]
+          }
+        ]
+      },
+      "candidate": {
+        "Logistic regression": [
+          {
+            "balanced_accuracy": 0.9286089238845144,
+            "sensitivity": 0.9238845144356955,
+            "specificity": 0.9333333333333333,
+            "roc_auc": 0.9842908525323224,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                126,
+                9
+              ],
+              [
+                29,
+                352
+              ]
+            ]
+          },
+          {
+            "balanced_accuracy": 0.931466899970837,
+            "sensitivity": 0.937007874015748,
+            "specificity": 0.9259259259259259,
+            "roc_auc": 0.983902012248469,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                125,
+                10
+              ],
+              [
+                24,
+                357
+              ]
+            ]
+          },
+          {
+            "balanced_accuracy": 0.8813939924176145,
+            "sensitivity": 0.9553805774278216,
+            "specificity": 0.8074074074074075,
+            "roc_auc": 0.9709147467677652,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                109,
+                26
+              ],
+              [
+                17,
+                364
+              ]
+            ]
+          }
+        ],
+        "Small CNN": [
+          {
+            "balanced_accuracy": 0.9550014581510644,
+            "sensitivity": 0.9396325459317585,
+            "specificity": 0.9703703703703703,
+            "roc_auc": 0.9894624283075727,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                131,
+                4
+              ],
+              [
+                23,
+                358
+              ]
+            ]
+          },
+          {
+            "balanced_accuracy": 0.9478273549139691,
+            "sensitivity": 0.94750656167979,
+            "specificity": 0.9481481481481482,
+            "roc_auc": 0.9897151744920774,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                128,
+                7
+              ],
+              [
+                20,
+                361
+              ]
+            ]
+          },
+          {
+            "balanced_accuracy": 0.9496062992125984,
+            "sensitivity": 0.9658792650918635,
+            "specificity": 0.9333333333333333,
+            "roc_auc": 0.9841742004471663,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                126,
+                9
+              ],
+              [
+                13,
+                368
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "sites": {
+    "HWCMC": {
+      "normal": 2291,
+      "pneumonia": 3341,
+      "input_description": {
+        "0": {
+          "median_mean_pixel": 0.5709083676338196,
+          "median_pixel_sd": 0.178292915225029
+        },
+        "1": {
+          "median_mean_pixel": 0.5448929667472839,
+          "median_pixel_sd": 0.18029817938804626
+        }
+      },
+      "models": {
+        "Logistic regression": {
+          "before": {
+            "specificity": 0.6381492797904845,
+            "false_positives": 829,
+            "normal_score_quartiles": [
+              0.042714997375485675,
+              0.24570614466321009,
+              0.7336031731949104
+            ],
+            "balanced_accuracy": 0.6020737419604922,
+            "sensitivity": 0.5659982041304998,
+            "roc_auc": 0.640018834027873,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                1462,
+                829
+              ],
+              [
+                1450,
+                1891
+              ]
+            ],
+            "pneumonia_score_quartiles": [
+              0.16250464202282097,
+              0.6289783087405431,
+              0.9456010460790176
+            ],
+            "subtype_sensitivity": {
+              "Bacterial": 0.5749097472924187,
+              "Mixed": 0.649624060150376,
+              "Mycoplasma": 0.3913764510779436,
+              "Viral": 0.5133333333333333
+            }
+          },
+          "after": {
+            "specificity": 0.5560890440855522,
+            "false_positives": 1017,
+            "normal_score_quartiles": [
+              0.12330503878916066,
+              0.4085301934099683,
+              0.8229179607234507
+            ],
+            "balanced_accuracy": 0.6093824448203875,
+            "sensitivity": 0.662675845555223,
+            "roc_auc": 0.6516696451936191,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                1274,
+                1017
+              ],
+              [
+                1127,
+                2214
+              ]
+            ],
+            "pneumonia_score_quartiles": [
+              0.32598669374289224,
+              0.7905966418383199,
+              0.9872454970596579
+            ],
+            "subtype_sensitivity": {
+              "Bacterial": 0.6895306859205776,
+              "Mixed": 0.7240601503759398,
+              "Mycoplasma": 0.5174129353233831,
+              "Viral": 0.5833333333333334
+            }
+          },
+          "paired_change": {
+            "specificity": {
+              "change": -0.08206023570493234,
+              "interval_95": [
+                -0.1004037538192929,
+                -0.06416412047140986
+              ]
+            },
+            "sensitivity": {
+              "change": 0.09667764142472314,
+              "interval_95": [
+                0.08260999700688416,
+                0.11134390900927867
+              ]
+            },
+            "balanced_accuracy": {
+              "change": 0.007308702859895398,
+              "interval_95": [
+                -0.004478792513578439,
+                0.019052717379446728
+              ]
+            }
+          }
+        },
+        "Small CNN": {
+          "before": {
+            "specificity": 0.686163247490179,
+            "false_positives": 719,
+            "normal_score_quartiles": [
+              0.042324209585785866,
+              0.20301799476146698,
+              0.6409070491790771
+            ],
+            "balanced_accuracy": 0.5630756375134223,
+            "sensitivity": 0.43998802753666566,
+            "roc_auc": 0.5887792646968716,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                1572,
+                719
+              ],
+              [
+                1871,
+                1470
+              ]
+            ],
+            "pneumonia_score_quartiles": [
+              0.08435087651014328,
+              0.3798265755176544,
+              0.8235539793968201
+            ],
+            "subtype_sensitivity": {
+              "Bacterial": 0.4657039711191336,
+              "Mixed": 0.5135338345864662,
+              "Mycoplasma": 0.26865671641791045,
+              "Viral": 0.36333333333333334
+            }
+          },
+          "after": {
+            "specificity": 0.6656481885639459,
+            "false_positives": 766,
+            "normal_score_quartiles": [
+              0.05268656276166439,
+              0.23162250220775604,
+              0.6702849566936493
+            ],
+            "balanced_accuracy": 0.6273466923065165,
+            "sensitivity": 0.5890451960490871,
+            "roc_auc": 0.682648851334641,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                1525,
+                766
+              ],
+              [
+                1373,
+                1968
+              ]
+            ],
+            "pneumonia_score_quartiles": [
+              0.21423722803592682,
+              0.6657385230064392,
+              0.9585942029953003
+            ],
+            "subtype_sensitivity": {
+              "Bacterial": 0.5965703971119134,
+              "Mixed": 0.6849624060150376,
+              "Mycoplasma": 0.41459369817578773,
+              "Viral": 0.4866666666666667
+            }
+          },
+          "paired_change": {
+            "specificity": {
+              "change": -0.020515058926233086,
+              "interval_95": [
+                -0.03841117415975556,
+                -0.0030554343081623746
+              ]
+            },
+            "sensitivity": {
+              "change": 0.14905716851242143,
+              "interval_95": [
+                0.13259503142771625,
+                0.1655193055971266
+              ]
+            },
+            "balanced_accuracy": {
+              "change": 0.06427105479309417,
+              "interval_95": [
+                0.0516121361505813,
+                0.07683727143850244
+              ]
+            }
+          }
+        }
+      }
+    },
+    "BDCXR": {
+      "normal": 880,
+      "pneumonia": 2377,
+      "input_description": {
+        "0": {
+          "median_mean_pixel": 0.603168785572052,
+          "median_pixel_sd": 0.2350139617919922
+        },
+        "1": {
+          "median_mean_pixel": 0.6229192018508911,
+          "median_pixel_sd": 0.22336430847644806
+        }
+      },
+      "models": {
+        "Logistic regression": {
+          "before": {
+            "specificity": 0.38977272727272727,
+            "false_positives": 537,
+            "normal_score_quartiles": [
+              0.19152975922698234,
+              0.7408680668149514,
+              0.9851826966259314
+            ],
+            "balanced_accuracy": 0.6151640245534861,
+            "sensitivity": 0.8405553218342449,
+            "roc_auc": 0.666118005889777,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                343,
+                537
+              ],
+              [
+                379,
+                1998
+              ]
+            ],
+            "pneumonia_score_quartiles": [
+              0.762079611413672,
+              0.9742516043522202,
+              0.9979674306836753
+            ],
+            "subtype_sensitivity": {
+              "Bacterial": 0.8456330399458362,
+              "Viral": 0.8322222222222222
+            }
+          },
+          "after": {
+            "specificity": 0.4159090909090909,
+            "false_positives": 514,
+            "normal_score_quartiles": [
+              0.2632895135334808,
+              0.6118888456014195,
+              0.926770805614743
+            ],
+            "balanced_accuracy": 0.5632343098634642,
+            "sensitivity": 0.7105595288178376,
+            "roc_auc": 0.5834689448120243,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                366,
+                514
+              ],
+              [
+                688,
+                1689
+              ]
+            ],
+            "pneumonia_score_quartiles": [
+              0.43523015699433776,
+              0.7930726194231187,
+              0.957342642122839
+            ],
+            "subtype_sensitivity": {
+              "Bacterial": 0.7244414353419093,
+              "Viral": 0.6877777777777778
+            }
+          },
+          "paired_change": {
+            "specificity": {
+              "change": 0.026136363636363635,
+              "interval_95": [
+                -0.0034374999999999983,
+                0.05568181818181818
+              ]
+            },
+            "sensitivity": {
+              "change": -0.12999579301640724,
+              "interval_95": [
+                -0.14556163230963398,
+                -0.11358855700462768
+              ]
+            },
+            "balanced_accuracy": {
+              "change": -0.0519297146900218,
+              "interval_95": [
+                -0.0688069616017134,
+                -0.034443656299001806
+              ]
+            }
+          }
+        },
+        "Small CNN": {
+          "before": {
+            "specificity": 0.35795454545454547,
+            "false_positives": 565,
+            "normal_score_quartiles": [
+              0.20229845494031906,
+              0.8214921057224274,
+              0.9936172366142273
+            ],
+            "balanced_accuracy": 0.6116655352430489,
+            "sensitivity": 0.8653765250315524,
+            "roc_auc": 0.6920153363674608,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                315,
+                565
+              ],
+              [
+                320,
+                2057
+              ]
+            ],
+            "pneumonia_score_quartiles": [
+              0.8707379698753357,
+              0.9945369362831116,
+              0.9996503591537476
+            ],
+            "subtype_sensitivity": {
+              "Bacterial": 0.8706838185511171,
+              "Viral": 0.8566666666666667
+            }
+          },
+          "after": {
+            "specificity": 0.5761363636363637,
+            "false_positives": 373,
+            "normal_score_quartiles": [
+              0.13844050467014313,
+              0.388087660074234,
+              0.8030582666397095
+            ],
+            "balanced_accuracy": 0.573091320227942,
+            "sensitivity": 0.5700462768195204,
+            "roc_auc": 0.5835325276322332,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                507,
+                373
+              ],
+              [
+                1022,
+                1355
+              ]
+            ],
+            "pneumonia_score_quartiles": [
+              0.24065086245536804,
+              0.6284446716308594,
+              0.9119669795036316
+            ],
+            "subtype_sensitivity": {
+              "Bacterial": 0.5924170616113744,
+              "Viral": 0.5333333333333333
+            }
+          },
+          "paired_change": {
+            "specificity": {
+              "change": 0.21818181818181817,
+              "interval_95": [
+                0.18636363636363637,
+                0.25
+              ]
+            },
+            "sensitivity": {
+              "change": -0.29533024821203196,
+              "interval_95": [
+                -0.3155237694572991,
+                -0.275126209507783
+              ]
+            },
+            "balanced_accuracy": {
+              "change": -0.0385742150151069,
+              "interval_95": [
+                -0.057491872872604884,
+                -0.01929612503346466
+              ]
+            }
+          }
+        }
+      }
+    },
+    "NPA": {
+      "normal": 125,
+      "pneumonia": 0,
+      "input_description": {
+        "0": {
+          "median_mean_pixel": 0.3325730264186859,
+          "median_pixel_sd": 0.12293218076229095
+        }
+      },
+      "models": {
+        "Logistic regression": {
+          "before": {
+            "specificity": 0.2,
+            "false_positives": 100,
+            "normal_score_quartiles": [
+              0.5868506838027869,
+              0.8924576085204198,
+              0.9884376393385816
+            ]
+          },
+          "after": {
+            "specificity": 0.296,
+            "false_positives": 88,
+            "normal_score_quartiles": [
+              0.3336087648275374,
+              0.9153253011699817,
+              0.9963845115534689
+            ]
+          },
+          "paired_change": {
+            "specificity": {
+              "change": 0.096,
+              "interval_95": [
+                0.024,
+                0.16
+              ]
+            }
+          }
+        },
+        "Small CNN": {
+          "before": {
+            "specificity": 0.096,
+            "false_positives": 113,
+            "normal_score_quartiles": [
+              0.8319398760795593,
+              0.9437731504440308,
+              0.9946014881134033
+            ]
+          },
+          "after": {
+            "specificity": 0.176,
+            "false_positives": 103,
+            "normal_score_quartiles": [
+              0.6361648440361023,
+              0.9459185600280762,
+              0.9992952346801758
+            ]
+          },
+          "paired_change": {
+            "specificity": {
+              "change": 0.08,
+              "interval_95": [
+                0.016,
+                0.152
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

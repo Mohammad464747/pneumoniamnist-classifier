@@ -1,0 +1,1006 @@
+{
+  "archive_sha256": "90811e5a1ef2a66287ab38b0044dec9340bcc6d567c9f885bba683976cfe413c",
+  "freeze_sha256": "53d239368106728a1dc5a97c3e8166622531237dc791ac21d34e25c9d23ce643",
+  "development": {
+    "seed": 42,
+    "checkpoint": {
+      "epoch": 12,
+      "balanced_accuracy": 0.9185258092738408,
+      "images": 2064
+    },
+    "cnn_fit_seconds": 41.52456700000039,
+    "validation_images": 516,
+    "training_profiles": [
+      [
+        0.7,
+        0.84,
+        0.05,
+        2,
+        -1,
+        1
+      ],
+      [
+        1.45,
+        1.06,
+        -0.04,
+        3,
+        1,
+        -1
+      ]
+    ],
+    "validation_stress_profiles": [
+      [
+        0.82,
+        0.8,
+        0.08,
+        1,
+        0,
+        0
+      ],
+      [
+        1.24,
+        1.12,
+        -0.06,
+        2,
+        1,
+        0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0,
+        3,
+        -2,
+        1
+      ]
+    ],
+    "reference_sha256": "06816b96a8151ef1d29474711d4ef78e49071ea82060d8148cdb0f2ac1107d34",
+    "candidate_sha256": "0a1c33ab4777e24a808e991280432cd52114ba6d1fede6c4f823f12fb7dc7b69",
+    "selection": {
+      "Logistic regression": "normalized_augmented",
+      "Small CNN": "normalized_augmented"
+    },
+    "thresholds": {
+      "Logistic regression": {
+        "reference": 0.5,
+        "cutoff_only": 0.65,
+        "normalized_augmented": 0.3
+      },
+      "Small CNN": {
+        "reference": 0.5,
+        "cutoff_only": 0.65,
+        "normalized_augmented": 0.2
+      }
+    },
+    "internal_validation": {
+      "Logistic regression": {
+        "reference": {
+          "clean": {
+            "balanced_accuracy": 0.9302420530766988,
+            "sensitivity": 0.979002624671916,
+            "specificity": 0.8814814814814815,
+            "roc_auc": 0.9914260717410324,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                119,
+                16
+              ],
+              [
+                8,
+                373
+              ]
+            ]
+          },
+          "stress_mean": {
+            "balanced_accuracy": 0.608204529989307,
+            "sensitivity": 0.9991251093613299,
+            "specificity": 0.21728395061728392,
+            "roc_auc": 0.913729302355724
+          },
+          "stress_conditions": [
+            {
+              "balanced_accuracy": 0.7222222222222222,
+              "sensitivity": 1.0,
+              "specificity": 0.4444444444444444,
+              "roc_auc": 0.9818994847866239,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  60,
+                  75
+                ],
+                [
+                  0,
+                  381
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.5653543307086615,
+              "sensitivity": 0.9973753280839895,
+              "specificity": 0.13333333333333333,
+              "roc_auc": 0.8838534072129873,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  18,
+                  117
+                ],
+                [
+                  1,
+                  380
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.537037037037037,
+              "sensitivity": 1.0,
+              "specificity": 0.07407407407407407,
+              "roc_auc": 0.875435015067561,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  10,
+                  125
+                ],
+                [
+                  0,
+                  381
+                ]
+              ]
+            }
+          ]
+        },
+        "cutoff_only": {
+          "clean": {
+            "balanced_accuracy": 0.9432779235928842,
+            "sensitivity": 0.9606299212598425,
+            "specificity": 0.9259259259259259,
+            "roc_auc": 0.9914260717410324,
+            "threshold": 0.65,
+            "confusion_matrix": [
+              [
+                125,
+                10
+              ],
+              [
+                15,
+                366
+              ]
+            ]
+          },
+          "stress_mean": {
+            "balanced_accuracy": 0.6452415670263439,
+            "sensitivity": 0.9991251093613299,
+            "specificity": 0.291358024691358,
+            "roc_auc": 0.913729302355724
+          },
+          "stress_conditions": [
+            {
+              "balanced_accuracy": 0.7962962962962963,
+              "sensitivity": 1.0,
+              "specificity": 0.5925925925925926,
+              "roc_auc": 0.9818994847866239,
+              "threshold": 0.65,
+              "confusion_matrix": [
+                [
+                  80,
+                  55
+                ],
+                [
+                  0,
+                  381
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.5875765529308836,
+              "sensitivity": 0.9973753280839895,
+              "specificity": 0.17777777777777778,
+              "roc_auc": 0.8838534072129873,
+              "threshold": 0.65,
+              "confusion_matrix": [
+                [
+                  24,
+                  111
+                ],
+                [
+                  1,
+                  380
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.5518518518518518,
+              "sensitivity": 1.0,
+              "specificity": 0.1037037037037037,
+              "roc_auc": 0.875435015067561,
+              "threshold": 0.65,
+              "confusion_matrix": [
+                [
+                  14,
+                  121
+                ],
+                [
+                  0,
+                  381
+                ]
+              ]
+            }
+          ],
+          "passes_clean_guard": true
+        },
+        "normalized_augmented": {
+          "clean": {
+            "balanced_accuracy": 0.9112569262175562,
+            "sensitivity": 0.963254593175853,
+            "specificity": 0.8592592592592593,
+            "roc_auc": 0.970331486341985,
+            "threshold": 0.3,
+            "confusion_matrix": [
+              [
+                116,
+                19
+              ],
+              [
+                14,
+                367
+              ]
+            ]
+          },
+          "stress_mean": {
+            "balanced_accuracy": 0.8157869155244484,
+            "sensitivity": 0.9772528433945756,
+            "specificity": 0.6543209876543211,
+            "roc_auc": 0.9621658403810635
+          },
+          "stress_conditions": [
+            {
+              "balanced_accuracy": 0.879235928842228,
+              "sensitivity": 0.9658792650918635,
+              "specificity": 0.7925925925925926,
+              "roc_auc": 0.9704481384271411,
+              "threshold": 0.3,
+              "confusion_matrix": [
+                [
+                  107,
+                  28
+                ],
+                [
+                  13,
+                  368
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.8141149023038787,
+              "sensitivity": 0.9763779527559056,
+              "specificity": 0.6518518518518519,
+              "roc_auc": 0.9602799650043745,
+              "threshold": 0.3,
+              "confusion_matrix": [
+                [
+                  88,
+                  47
+                ],
+                [
+                  9,
+                  372
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.7540099154272382,
+              "sensitivity": 0.989501312335958,
+              "specificity": 0.5185185185185185,
+              "roc_auc": 0.9557694177116749,
+              "threshold": 0.3,
+              "confusion_matrix": [
+                [
+                  70,
+                  65
+                ],
+                [
+                  4,
+                  377
+                ]
+              ]
+            }
+          ],
+          "passes_clean_guard": true
+        }
+      },
+      "Small CNN": {
+        "reference": {
+          "clean": {
+            "balanced_accuracy": 0.952230971128609,
+            "sensitivity": 0.9711286089238845,
+            "specificity": 0.9333333333333333,
+            "roc_auc": 0.9910372314571789,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                126,
+                9
+              ],
+              [
+                11,
+                370
+              ]
+            ]
+          },
+          "stress_mean": {
+            "balanced_accuracy": 0.62795761640906,
+            "sensitivity": 0.9991251093613299,
+            "specificity": 0.2567901234567901,
+            "roc_auc": 0.9352192087100223
+          },
+          "stress_conditions": [
+            {
+              "balanced_accuracy": 0.7616506270049577,
+              "sensitivity": 0.9973753280839895,
+              "specificity": 0.5259259259259259,
+              "roc_auc": 0.9804218917079809,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  71,
+                  64
+                ],
+                [
+                  1,
+                  380
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.5925925925925926,
+              "sensitivity": 1.0,
+              "specificity": 0.18518518518518517,
+              "roc_auc": 0.9161465927870127,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  25,
+                  110
+                ],
+                [
+                  0,
+                  381
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.5296296296296297,
+              "sensitivity": 1.0,
+              "specificity": 0.05925925925925926,
+              "roc_auc": 0.9090891416350734,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  8,
+                  127
+                ],
+                [
+                  0,
+                  381
+                ]
+              ]
+            }
+          ]
+        },
+        "cutoff_only": {
+          "clean": {
+            "balanced_accuracy": 0.9541557305336833,
+            "sensitivity": 0.952755905511811,
+            "specificity": 0.9555555555555556,
+            "roc_auc": 0.9910372314571789,
+            "threshold": 0.65,
+            "confusion_matrix": [
+              [
+                129,
+                6
+              ],
+              [
+                18,
+                363
+              ]
+            ]
+          },
+          "stress_mean": {
+            "balanced_accuracy": 0.6756683192378731,
+            "sensitivity": 0.9982502187226596,
+            "specificity": 0.35308641975308647,
+            "roc_auc": 0.9352192087100223
+          },
+          "stress_conditions": [
+            {
+              "balanced_accuracy": 0.8195975503062117,
+              "sensitivity": 0.994750656167979,
+              "specificity": 0.6444444444444445,
+              "roc_auc": 0.9804218917079809,
+              "threshold": 0.65,
+              "confusion_matrix": [
+                [
+                  87,
+                  48
+                ],
+                [
+                  2,
+                  379
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.6407407407407407,
+              "sensitivity": 1.0,
+              "specificity": 0.2814814814814815,
+              "roc_auc": 0.9161465927870127,
+              "threshold": 0.65,
+              "confusion_matrix": [
+                [
+                  38,
+                  97
+                ],
+                [
+                  0,
+                  381
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.5666666666666667,
+              "sensitivity": 1.0,
+              "specificity": 0.13333333333333333,
+              "roc_auc": 0.9090891416350734,
+              "threshold": 0.65,
+              "confusion_matrix": [
+                [
+                  18,
+                  117
+                ],
+                [
+                  0,
+                  381
+                ]
+              ]
+            }
+          ],
+          "passes_clean_guard": true
+        },
+        "normalized_augmented": {
+          "clean": {
+            "balanced_accuracy": 0.9419655876348789,
+            "sensitivity": 0.958005249343832,
+            "specificity": 0.9259259259259259,
+            "roc_auc": 0.9847769028871391,
+            "threshold": 0.2,
+            "confusion_matrix": [
+              [
+                125,
+                10
+              ],
+              [
+                16,
+                365
+              ]
+            ]
+          },
+          "stress_mean": {
+            "balanced_accuracy": 0.8547292699523671,
+            "sensitivity": 0.9860017497812774,
+            "specificity": 0.7234567901234569,
+            "roc_auc": 0.9831243316807622
+          },
+          "stress_conditions": [
+            {
+              "balanced_accuracy": 0.9217556138815981,
+              "sensitivity": 0.984251968503937,
+              "specificity": 0.8592592592592593,
+              "roc_auc": 0.9837659181491203,
+              "threshold": 0.2,
+              "confusion_matrix": [
+                [
+                  116,
+                  19
+                ],
+                [
+                  6,
+                  375
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.873374161563138,
+              "sensitivity": 0.9763779527559056,
+              "specificity": 0.7703703703703704,
+              "roc_auc": 0.9794497909983475,
+              "threshold": 0.2,
+              "confusion_matrix": [
+                [
+                  104,
+                  31
+                ],
+                [
+                  9,
+                  372
+                ]
+              ]
+            },
+            {
+              "balanced_accuracy": 0.7690580344123652,
+              "sensitivity": 0.9973753280839895,
+              "specificity": 0.5407407407407407,
+              "roc_auc": 0.9861572858948188,
+              "threshold": 0.2,
+              "confusion_matrix": [
+                [
+                  73,
+                  62
+                ],
+                [
+                  1,
+                  380
+                ]
+              ]
+            }
+          ],
+          "passes_clean_guard": true
+        }
+      }
+    }
+  },
+  "official": {
+    "counts": [
+      234,
+      390
+    ],
+    "results": {
+      "Logistic regression": {
+        "reference": {
+          "balanced_accuracy": 0.7987179487179488,
+          "sensitivity": 0.982051282051282,
+          "specificity": 0.6153846153846154,
+          "roc_auc": 0.9238220468989699,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              144,
+              90
+            ],
+            [
+              7,
+              383
+            ]
+          ]
+        },
+        "cutoff_only": {
+          "balanced_accuracy": 0.8282051282051281,
+          "sensitivity": 0.9769230769230769,
+          "specificity": 0.6794871794871795,
+          "roc_auc": 0.9238220468989699,
+          "threshold": 0.65,
+          "confusion_matrix": [
+            [
+              159,
+              75
+            ],
+            [
+              9,
+              381
+            ]
+          ],
+          "paired_change_95": {
+            "balanced_accuracy": [
+              0.014102564102564105,
+              0.04658119658119658
+            ],
+            "specificity": [
+              0.03418803418803419,
+              0.09829059829059829
+            ],
+            "sensitivity": [
+              -0.01282051282051282,
+              0.0
+            ]
+          }
+        },
+        "normalized_augmented": {
+          "balanced_accuracy": 0.8102564102564103,
+          "sensitivity": 0.9666666666666667,
+          "specificity": 0.6538461538461539,
+          "roc_auc": 0.9351194389655928,
+          "threshold": 0.3,
+          "confusion_matrix": [
+            [
+              153,
+              81
+            ],
+            [
+              13,
+              377
+            ]
+          ],
+          "paired_change_95": {
+            "balanced_accuracy": [
+              -0.02735042735042735,
+              0.05
+            ],
+            "specificity": [
+              -0.038461538461538464,
+              0.11538461538461539
+            ],
+            "sensitivity": [
+              -0.03333333333333333,
+              0.0
+            ]
+          }
+        }
+      },
+      "Small CNN": {
+        "reference": {
+          "balanced_accuracy": 0.8183760683760684,
+          "sensitivity": 0.9743589743589743,
+          "specificity": 0.6623931623931624,
+          "roc_auc": 0.9251150558842867,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              155,
+              79
+            ],
+            [
+              10,
+              380
+            ]
+          ]
+        },
+        "cutoff_only": {
+          "balanced_accuracy": 0.8401709401709402,
+          "sensitivity": 0.9666666666666667,
+          "specificity": 0.7136752136752137,
+          "roc_auc": 0.9251150558842867,
+          "threshold": 0.65,
+          "confusion_matrix": [
+            [
+              167,
+              67
+            ],
+            [
+              13,
+              377
+            ]
+          ],
+          "paired_change_95": {
+            "balanced_accuracy": [
+              0.008119658119658122,
+              0.037606837606837605
+            ],
+            "specificity": [
+              0.02564102564102564,
+              0.0811965811965812
+            ],
+            "sensitivity": [
+              -0.017948717948717947,
+              0.0
+            ]
+          }
+        },
+        "normalized_augmented": {
+          "balanced_accuracy": 0.8555555555555556,
+          "sensitivity": 0.9846153846153847,
+          "specificity": 0.7264957264957265,
+          "roc_auc": 0.968529476221784,
+          "threshold": 0.2,
+          "confusion_matrix": [
+            [
+              170,
+              64
+            ],
+            [
+              6,
+              384
+            ]
+          ],
+          "paired_change_95": {
+            "balanced_accuracy": [
+              0.0016987179487179486,
+              0.0735042735042735
+            ],
+            "specificity": [
+              -0.004273504273504274,
+              0.13675213675213677
+            ],
+            "sensitivity": [
+              -0.005128205128205128,
+              0.028205128205128206
+            ]
+          }
+        }
+      }
+    },
+    "descriptive_quartiles": {
+      "0": {
+        "mean_intensity": [
+          0.5182948261499405,
+          0.5583208501338959,
+          0.5944440215826035
+        ],
+        "pixel_sd": [
+          0.15218761563301086,
+          0.16914770007133484,
+          0.1905747354030609
+        ],
+        "outer_minus_center": [
+          -0.03890024125576019,
+          -0.0010081082582473755,
+          0.028109058737754822
+        ],
+        "Logistic regression score": [
+          0.041476629980421634,
+          0.29068776069209923,
+          0.8224150541928821
+        ],
+        "Small CNN score": [
+          0.03472701832652092,
+          0.17964164167642593,
+          0.7172268182039261
+        ]
+      },
+      "1": {
+        "mean_intensity": [
+          0.5228753983974457,
+          0.5813000500202179,
+          0.6233431249856949
+        ],
+        "pixel_sd": [
+          0.11648688279092312,
+          0.13233712315559387,
+          0.15355854108929634
+        ],
+        "outer_minus_center": [
+          -0.06447432935237885,
+          -0.040497735142707825,
+          -0.019537031650543213
+        ],
+        "Logistic regression score": [
+          0.9887917858463003,
+          0.9981416343452025,
+          0.999574072493888
+        ],
+        "Small CNN score": [
+          0.9814082831144333,
+          0.9968927800655365,
+          0.9993457943201065
+        ]
+      }
+    }
+  },
+  "external": {
+    "counts": [
+      880,
+      2377
+    ],
+    "results": {
+      "Logistic regression": {
+        "reference": {
+          "balanced_accuracy": 0.6151640245534861,
+          "sensitivity": 0.8405553218342449,
+          "specificity": 0.38977272727272727,
+          "roc_auc": 0.666118005889777,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              343,
+              537
+            ],
+            [
+              379,
+              1998
+            ]
+          ]
+        },
+        "cutoff_only": {
+          "balanced_accuracy": 0.6284738688950932,
+          "sensitivity": 0.792175010517459,
+          "specificity": 0.4647727272727273,
+          "roc_auc": 0.666118005889777,
+          "threshold": 0.65,
+          "confusion_matrix": [
+            [
+              409,
+              471
+            ],
+            [
+              494,
+              1883
+            ]
+          ],
+          "paired_change_95": {
+            "balanced_accuracy": [
+              0.004010916644356902,
+              0.02307448631774199
+            ],
+            "specificity": [
+              0.05909090909090909,
+              0.09318181818181819
+            ],
+            "sensitivity": [
+              -0.05721497686159024,
+              -0.03996634413125789
+            ]
+          }
+        },
+        "normalized_augmented": {
+          "balanced_accuracy": 0.5536450166367078,
+          "sensitivity": 0.5788809423643247,
+          "specificity": 0.5284090909090909,
+          "roc_auc": 0.575079837074999,
+          "threshold": 0.3,
+          "confusion_matrix": [
+            [
+              465,
+              415
+            ],
+            [
+              1001,
+              1376
+            ]
+          ],
+          "paired_change_95": {
+            "balanced_accuracy": [
+              -0.08037661466898688,
+              -0.04247534372968219
+            ],
+            "specificity": [
+              0.10681818181818181,
+              0.1715909090909091
+            ],
+            "sensitivity": [
+              -0.2810370214556163,
+              -0.2419015565839293
+            ]
+          }
+        }
+      },
+      "Small CNN": {
+        "reference": {
+          "balanced_accuracy": 0.6116655352430489,
+          "sensitivity": 0.8653765250315524,
+          "specificity": 0.35795454545454547,
+          "roc_auc": 0.6920153363674608,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              315,
+              565
+            ],
+            [
+              320,
+              2057
+            ]
+          ]
+        },
+        "cutoff_only": {
+          "balanced_accuracy": 0.6208071193635981,
+          "sensitivity": 0.8245687841817417,
+          "specificity": 0.41704545454545455,
+          "roc_auc": 0.6920153363674608,
+          "threshold": 0.65,
+          "confusion_matrix": [
+            [
+              367,
+              513
+            ],
+            [
+              417,
+              1960
+            ]
+          ],
+          "paired_change_95": {
+            "balanced_accuracy": [
+              0.0005989513615328743,
+              0.017875144615061
+            ],
+            "specificity": [
+              0.04431818181818182,
+              0.07613636363636364
+            ],
+            "sensitivity": [
+              -0.049221708035338665,
+              -0.03281447202355911
+            ]
+          }
+        },
+        "normalized_augmented": {
+          "balanced_accuracy": 0.5537826997361075,
+          "sensitivity": 0.5246108540176694,
+          "specificity": 0.5829545454545455,
+          "roc_auc": 0.5763844800550733,
+          "threshold": 0.2,
+          "confusion_matrix": [
+            [
+              513,
+              367
+            ],
+            [
+              1130,
+              1247
+            ]
+          ],
+          "paired_change_95": {
+            "balanced_accuracy": [
+              -0.07831850331778024,
+              -0.03757263022526486
+            ],
+            "specificity": [
+              0.18863636363636363,
+              0.2625
+            ],
+            "sensitivity": [
+              -0.3622318047959613,
+              -0.3197307530500631
+            ]
+          }
+        }
+      }
+    },
+    "descriptive_quartiles": {
+      "0": {
+        "mean_intensity": [
+          0.5710033923387527,
+          0.603168785572052,
+          0.6321591138839722
+        ],
+        "pixel_sd": [
+          0.21690683811903,
+          0.2350139543414116,
+          0.24915685132145882
+        ],
+        "outer_minus_center": [
+          0.009825736284255981,
+          0.056440532207489014,
+          0.11254344880580902
+        ],
+        "Logistic regression score": [
+          0.19152975922698234,
+          0.7408680668149514,
+          0.9851826966259314
+        ],
+        "Small CNN score": [
+          0.20229845494031906,
+          0.8214921057224274,
+          0.9936172366142273
+        ]
+      },
+      "1": {
+        "mean_intensity": [
+          0.5920568108558655,
+          0.6229192018508911,
+          0.6520458459854126
+        ],
+        "pixel_sd": [
+          0.20466242730617523,
+          0.22336430847644806,
+          0.23746760189533234
+        ],
+        "outer_minus_center": [
+          -0.00985175371170044,
+          0.020947396755218506,
+          0.05540388822555542
+        ],
+        "Logistic regression score": [
+          0.762079611413672,
+          0.9742516043522202,
+          0.9979674306836753
+        ],
+        "Small CNN score": [
+          0.8707379698753357,
+          0.9945369362831116,
+          0.9996503591537476
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "protocol": "development-only-v1",
+  "dataset_md5": "28209eda62fecd6e6a2d98b1501bb15f",
+  "seeds": [
+    42,
+    7,
+    17,
+    29,
+    53
+  ],
+  "eligible_validation_images": 516,
+  "threshold_grid": [
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7
+  ],
+  "min_balanced_accuracy_gain": 0.01,
+  "max_sensitivity_loss": 0.01,
+  "weighted_positive_loss_multiplier": 0.34745277618775045,
+  "frozen_seed": 42,
+  "selected_method": "reference",
+  "summary": {
+    "reference": {
+      "balanced_accuracy": {
+        "mean": 0.9515018955963838,
+        "min": 0.9456692913385827,
+        "max": 0.9560804899387576
+      },
+      "sensitivity": {
+        "mean": 0.9548556430446193,
+        "min": 0.9343832020997376,
+        "max": 0.9711286089238845
+      },
+      "specificity": {
+        "mean": 0.9481481481481481,
+        "min": 0.9333333333333333,
+        "max": 0.9777777777777777
+      },
+      "roc_auc": {
+        "mean": 0.9895440847671819,
+        "min": 0.9871099445902596,
+        "max": 0.9910372314571789
+      },
+      "average_precision": {
+        "mean": 0.9962407889039232,
+        "min": 0.9953204862995882,
+        "max": 0.9967430503520367
+      },
+      "brier_score": {
+        "mean": 0.038523272244813146,
+        "min": 0.030423971011289273,
+        "max": 0.043008123614838384
+      },
+      "fit_seconds": {
+        "mean": 17.472326820000127,
+        "min": 15.375267000000349,
+        "max": 23.133558399999856
+      }
+    },
+    "validation_threshold": {
+      "balanced_accuracy": {
+        "mean": 0.9545756780402449,
+        "min": 0.9485272674249052,
+        "max": 0.9607174103237095
+      },
+      "sensitivity": {
+        "mean": 0.9669291338582676,
+        "min": 0.9658792650918635,
+        "max": 0.9711286089238845
+      },
+      "specificity": {
+        "mean": 0.9422222222222224,
+        "min": 0.9259259259259259,
+        "max": 0.9555555555555556
+      },
+      "roc_auc": {
+        "mean": 0.9895440847671819,
+        "min": 0.9871099445902596,
+        "max": 0.9910372314571789
+      },
+      "average_precision": {
+        "mean": 0.9962407889039232,
+        "min": 0.9953204862995882,
+        "max": 0.9967430503520367
+      },
+      "brier_score": {
+        "mean": 0.038523272244813146,
+        "min": 0.030423971011289273,
+        "max": 0.043008123614838384
+      },
+      "fit_seconds": {
+        "mean": 17.472326820000127,
+        "min": 15.375267000000349,
+        "max": 23.133558399999856
+      }
+    },
+    "class_weighted": {
+      "balanced_accuracy": {
+        "mean": 0.9552522601341498,
+        "min": 0.952230971128609,
+        "max": 0.9587051618547682
+      },
+      "sensitivity": {
+        "mean": 0.9564304461942257,
+        "min": 0.9396325459317585,
+        "max": 0.9711286089238845
+      },
+      "specificity": {
+        "mean": 0.9540740740740741,
+        "min": 0.9333333333333333,
+        "max": 0.9777777777777777
+      },
+      "roc_auc": {
+        "mean": 0.9908894721493147,
+        "min": 0.9893652182366093,
+        "max": 0.9918732380674637
+      },
+      "average_precision": {
+        "mean": 0.9967599137069776,
+        "min": 0.9962016490855361,
+        "max": 0.9971220260821243
+      },
+      "brier_score": {
+        "mean": 0.03755125532635013,
+        "min": 0.03374514636286644,
+        "max": 0.0427977520821395
+      },
+      "fit_seconds": {
+        "mean": 16.06627098000008,
+        "min": 13.951910699999644,
+        "max": 20.121684200000345
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "method": "reference",
+      "threshold": 0.5,
+      "checkpoint": 12,
+      "fit_seconds": 17.608606200000395,
+      "balanced_accuracy": 0.952230971128609,
+      "sensitivity": 0.9711286089238845,
+      "specificity": 0.9333333333333333,
+      "roc_auc": 0.9910372314571789,
+      "average_precision": 0.9967430503520367,
+      "brier_score": 0.030423971011289273,
+      "confusion_matrix": [
+        [
+          126,
+          9
+        ],
+        [
+          11,
+          370
+        ]
+      ]
+    },
+    {
+      "seed": 42,
+      "method": "validation_threshold",
+      "threshold": 0.6,
+      "checkpoint": 12,
+      "fit_seconds": 17.608606200000395,
+      "balanced_accuracy": 0.9570137066200058,
+      "sensitivity": 0.9658792650918635,
+      "specificity": 0.9481481481481482,
+      "roc_auc": 0.9910372314571789,
+      "average_precision": 0.9967430503520367,
+      "brier_score": 0.030423971011289273,
+      "confusion_matrix": [
+        [
+          128,
+          7
+        ],
+        [
+          13,
+          368
+        ]
+      ]
+    },
+    {
+      "seed": 42,
+      "method": "class_weighted",
+      "threshold": 0.5,
+      "checkpoint": 12,
+      "fit_seconds": 14.3169355,
+      "balanced_accuracy": 0.9587051618547682,
+      "sensitivity": 0.9396325459317585,
+      "specificity": 0.9777777777777777,
+      "roc_auc": 0.9908428113152523,
+      "average_precision": 0.9967485814246818,
+      "brier_score": 0.0427977520821395,
+      "confusion_matrix": [
+        [
+          132,
+          3
+        ],
+        [
+          23,
+          358
+        ]
+      ]
+    },
+    {
+      "seed": 7,
+      "method": "reference",
+      "threshold": 0.5,
+      "checkpoint": 12,
+      "fit_seconds": 15.375267000000349,
+      "balanced_accuracy": 0.9560804899387576,
+      "sensitivity": 0.9343832020997376,
+      "specificity": 0.9777777777777777,
+      "roc_auc": 0.9909011373578304,
+      "average_precision": 0.9967336700923441,
+      "brier_score": 0.042964352810729106,
+      "confusion_matrix": [
+        [
+          132,
+          3
+        ],
+        [
+          25,
+          356
+        ]
+      ]
+    },
+    {
+      "seed": 7,
+      "method": "validation_threshold",
+      "threshold": 0.4,
+      "checkpoint": 12,
+      "fit_seconds": 15.375267000000349,
+      "balanced_accuracy": 0.9607174103237095,
+      "sensitivity": 0.9658792650918635,
+      "specificity": 0.9555555555555556,
+      "roc_auc": 0.9909011373578304,
+      "average_precision": 0.9967336700923441,
+      "brier_score": 0.042964352810729106,
+      "confusion_matrix": [
+        [
+          129,
+          6
+        ],
+        [
+          13,
+          368
+        ]
+      ]
+    },
+    {
+      "seed": 7,
+      "method": "class_weighted",
+      "threshold": 0.5,
+      "checkpoint": 11,
+      "fit_seconds": 20.121684200000345,
+      "balanced_accuracy": 0.9552347623213764,
+      "sensitivity": 0.94750656167979,
+      "specificity": 0.9629629629629629,
+      "roc_auc": 0.9910372314571789,
+      "average_precision": 0.9967863622662878,
+      "brier_score": 0.03943911979233762,
+      "confusion_matrix": [
+        [
+          130,
+          5
+        ],
+        [
+          20,
+          361
+        ]
+      ]
+    },
+    {
+      "seed": 17,
+      "method": "reference",
+      "threshold": 0.5,
+      "checkpoint": 6,
+      "fit_seconds": 23.133558399999856,
+      "balanced_accuracy": 0.9456692913385827,
+      "sensitivity": 0.958005249343832,
+      "specificity": 0.9333333333333333,
+      "roc_auc": 0.9871099445902596,
+      "average_precision": 0.9953204862995882,
+      "brier_score": 0.03980381994595221,
+      "confusion_matrix": [
+        [
+          126,
+          9
+        ],
+        [
+          16,
+          365
+        ]
+      ]
+    },
+    {
+      "seed": 17,
+      "method": "validation_threshold",
+      "threshold": 0.45,
+      "checkpoint": 6,
+      "fit_seconds": 23.133558399999856,
+      "balanced_accuracy": 0.9485272674249052,
+      "sensitivity": 0.9711286089238845,
+      "specificity": 0.9259259259259259,
+      "roc_auc": 0.9871099445902596,
+      "average_precision": 0.9953204862995882,
+      "brier_score": 0.03980381994595221,
+      "confusion_matrix": [
+        [
+          125,
+          10
+        ],
+        [
+          11,
+          370
+        ]
+      ]
+    },
+    {
+      "seed": 17,
+      "method": "class_weighted",
+      "threshold": 0.5,
+      "checkpoint": 9,
+      "fit_seconds": 15.737634400000388,
+      "balanced_accuracy": 0.952230971128609,
+      "sensitivity": 0.9711286089238845,
+      "specificity": 0.9333333333333333,
+      "roc_auc": 0.9893652182366093,
+      "average_precision": 0.9962016490855361,
+      "brier_score": 0.034491926774726504,
+      "confusion_matrix": [
+        [
+          126,
+          9
+        ],
+        [
+          11,
+          370
+        ]
+      ]
+    },
+    {
+      "seed": 29,
+      "method": "reference",
+      "threshold": 0.5,
+      "checkpoint": 6,
+      "fit_seconds": 15.460070099999939,
+      "balanced_accuracy": 0.9491396908719744,
+      "sensitivity": 0.9501312335958005,
+      "specificity": 0.9481481481481482,
+      "roc_auc": 0.9883931175269758,
+      "average_precision": 0.9958620516138296,
+      "brier_score": 0.043008123614838384,
+      "confusion_matrix": [
+        [
+          128,
+          7
+        ],
+        [
+          19,
+          362
+        ]
+      ]
+    },
+    {
+      "seed": 29,
+      "method": "validation_threshold",
+      "threshold": 0.4,
+      "checkpoint": 6,
+      "fit_seconds": 15.460070099999939,
+      "balanced_accuracy": 0.9496062992125984,
+      "sensitivity": 0.9658792650918635,
+      "specificity": 0.9333333333333333,
+      "roc_auc": 0.9883931175269758,
+      "average_precision": 0.9958620516138296,
+      "brier_score": 0.043008123614838384,
+      "confusion_matrix": [
+        [
+          126,
+          9
+        ],
+        [
+          13,
+          368
+        ]
+      ]
+    },
+    {
+      "seed": 29,
+      "method": "class_weighted",
+      "threshold": 0.5,
+      "checkpoint": 12,
+      "fit_seconds": 16.20319010000003,
+      "balanced_accuracy": 0.9533100029163022,
+      "sensitivity": 0.9658792650918635,
+      "specificity": 0.9407407407407408,
+      "roc_auc": 0.9918732380674637,
+      "average_precision": 0.9971220260821243,
+      "brier_score": 0.03374514636286644,
+      "confusion_matrix": [
+        [
+          127,
+          8
+        ],
+        [
+          13,
+          368
+        ]
+      ]
+    },
+    {
+      "seed": 53,
+      "method": "reference",
+      "threshold": 0.5,
+      "checkpoint": 11,
+      "fit_seconds": 15.78413240000009,
+      "balanced_accuracy": 0.9543890347039954,
+      "sensitivity": 0.9606299212598425,
+      "specificity": 0.9481481481481482,
+      "roc_auc": 0.9902789929036648,
+      "average_precision": 0.9965446861618178,
+      "brier_score": 0.03641609384125678,
+      "confusion_matrix": [
+        [
+          128,
+          7
+        ],
+        [
+          15,
+          366
+        ]
+      ]
+    },
+    {
+      "seed": 53,
+      "method": "validation_threshold",
+      "threshold": 0.45,
+      "checkpoint": 11,
+      "fit_seconds": 15.78413240000009,
+      "balanced_accuracy": 0.9570137066200058,
+      "sensitivity": 0.9658792650918635,
+      "specificity": 0.9481481481481482,
+      "roc_auc": 0.9902789929036648,
+      "average_precision": 0.9965446861618178,
+      "brier_score": 0.03641609384125678,
+      "confusion_matrix": [
+        [
+          128,
+          7
+        ],
+        [
+          13,
+          368
+        ]
+      ]
+    },
+    {
+      "seed": 53,
+      "method": "class_weighted",
+      "threshold": 0.5,
+      "checkpoint": 10,
+      "fit_seconds": 13.951910699999644,
+      "balanced_accuracy": 0.9567804024496938,
+      "sensitivity": 0.958005249343832,
+      "specificity": 0.9555555555555556,
+      "roc_auc": 0.9913288616700688,
+      "average_precision": 0.996940949676258,
+      "brier_score": 0.037282331619680614,
+      "confusion_matrix": [
+        [
+          129,
+          6
+        ],
+        [
+          16,
+          365
+        ]
+      ]
+    }
+  ]
+}

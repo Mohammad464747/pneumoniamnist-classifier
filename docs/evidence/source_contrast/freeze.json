@@ -1,0 +1,271 @@
+{
+  "revision": "source-local-contrast-v1",
+  "dataset_md5": "28209eda62fecd6e6a2d98b1501bb15f",
+  "seed": 42,
+  "train_count": 4708,
+  "validation_count": 516,
+  "reference_sha256": "06816b96a8151ef1d29474711d4ef78e49071ea82060d8148cdb0f2ac1107d34",
+  "candidate_sha256": "af00f0d935504e5172f910cbc2e3fa40bb1c93324d0209fc19558486a9b6f57a",
+  "code_sha256": "70687578c6d8a9dd658b7555a97d7815caa1384862c1d6c07907ec674f0c67c6",
+  "max_epochs": 12,
+  "checkpoint": {
+    "epoch": 12,
+    "balanced_accuracy": 0.950811704092544,
+    "images": 1548
+  },
+  "threshold": 0.5,
+  "train_perturbations": [
+    [
+      0.75,
+      0.85,
+      0.04,
+      1,
+      -1,
+      0
+    ],
+    [
+      1.4,
+      1.05,
+      -0.04,
+      2,
+      1,
+      0
+    ]
+  ],
+  "validation_perturbations": [
+    [
+      0.85,
+      0.8,
+      0.09,
+      0,
+      0,
+      0
+    ],
+    [
+      1.2,
+      1.08,
+      -0.07,
+      1,
+      0,
+      1
+    ]
+  ],
+  "source_validation": {
+    "reference": {
+      "Logistic regression": [
+        {
+          "balanced_accuracy": 0.9302420530766988,
+          "sensitivity": 0.979002624671916,
+          "specificity": 0.8814814814814815,
+          "roc_auc": 0.9914260717410324,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              119,
+              16
+            ],
+            [
+              8,
+              373
+            ]
+          ]
+        },
+        {
+          "balanced_accuracy": 0.9132691746864975,
+          "sensitivity": 0.989501312335958,
+          "specificity": 0.837037037037037,
+          "roc_auc": 0.9911149995139497,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              113,
+              22
+            ],
+            [
+              4,
+              377
+            ]
+          ]
+        },
+        {
+          "balanced_accuracy": 0.8616506270049578,
+          "sensitivity": 0.9973753280839895,
+          "specificity": 0.725925925925926,
+          "roc_auc": 0.9715952172645086,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              98,
+              37
+            ],
+            [
+              1,
+              380
+            ]
+          ]
+        }
+      ],
+      "Small CNN": [
+        {
+          "balanced_accuracy": 0.952230971128609,
+          "sensitivity": 0.9711286089238845,
+          "specificity": 0.9333333333333333,
+          "roc_auc": 0.9910372314571789,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              126,
+              9
+            ],
+            [
+              11,
+              370
+            ]
+          ]
+        },
+        {
+          "balanced_accuracy": 0.926771653543307,
+          "sensitivity": 0.9868766404199475,
+          "specificity": 0.8666666666666667,
+          "roc_auc": 0.9895013123359581,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              117,
+              18
+            ],
+            [
+              5,
+              376
+            ]
+          ]
+        },
+        {
+          "balanced_accuracy": 0.8566345873432488,
+          "sensitivity": 0.994750656167979,
+          "specificity": 0.7185185185185186,
+          "roc_auc": 0.9791581607854574,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              97,
+              38
+            ],
+            [
+              2,
+              379
+            ]
+          ]
+        }
+      ]
+    },
+    "candidate": {
+      "Logistic regression": [
+        {
+          "balanced_accuracy": 0.9286089238845144,
+          "sensitivity": 0.9238845144356955,
+          "specificity": 0.9333333333333333,
+          "roc_auc": 0.9842908525323224,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              126,
+              9
+            ],
+            [
+              29,
+              352
+            ]
+          ]
+        },
+        {
+          "balanced_accuracy": 0.931466899970837,
+          "sensitivity": 0.937007874015748,
+          "specificity": 0.9259259259259259,
+          "roc_auc": 0.983902012248469,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              125,
+              10
+            ],
+            [
+              24,
+              357
+            ]
+          ]
+        },
+        {
+          "balanced_accuracy": 0.8813939924176145,
+          "sensitivity": 0.9553805774278216,
+          "specificity": 0.8074074074074075,
+          "roc_auc": 0.9709147467677652,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              109,
+              26
+            ],
+            [
+              17,
+              364
+            ]
+          ]
+        }
+      ],
+      "Small CNN": [
+        {
+          "balanced_accuracy": 0.9550014581510644,
+          "sensitivity": 0.9396325459317585,
+          "specificity": 0.9703703703703703,
+          "roc_auc": 0.9894624283075727,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              131,
+              4
+            ],
+            [
+              23,
+              358
+            ]
+          ]
+        },
+        {
+          "balanced_accuracy": 0.9478273549139691,
+          "sensitivity": 0.94750656167979,
+          "specificity": 0.9481481481481482,
+          "roc_auc": 0.9897151744920774,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              128,
+              7
+            ],
+            [
+              20,
+              361
+            ]
+          ]
+        },
+        {
+          "balanced_accuracy": 0.9496062992125984,
+          "sensitivity": 0.9658792650918635,
+          "specificity": 0.9333333333333333,
+          "roc_auc": 0.9841742004471663,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              126,
+              9
+            ],
+            [
+              13,
+              368
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

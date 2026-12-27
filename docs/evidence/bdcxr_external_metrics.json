@@ -1,0 +1,136 @@
+{
+  "dataset": "BDCXR-3257 v1",
+  "doi": "10.6084/m9.figshare.32086362.v1",
+  "source_file": "https://ndownloader.figshare.com/files/64149946",
+  "provider": "Dr. M R Khan Shishu Hospital & Institute of Child Health, Dhaka, Bangladesh",
+  "source_ethics_clearance": "REC-FSIT-2025/No: 11928",
+  "archive_size_bytes": 922993307,
+  "archive_publisher_md5": "da8ec0833a2495c14a2114d7089c6259",
+  "archive_sha256": "90811e5a1ef2a66287ab38b0044dec9340bcc6d567c9f885bba683976cfe413c",
+  "reference_training_md5": "28209eda62fecd6e6a2d98b1501bb15f",
+  "frozen_model_sha256": "06816b96a8151ef1d29474711d4ef78e49071ea82060d8148cdb0f2ac1107d34",
+  "model_revision": "official-reference-v1",
+  "model_seed": 42,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 42,
+    "unit": "distinct model input image within binary class"
+  },
+  "preprocessing": "Stored JPEG pixels, grayscale, center square crop, bicubic resize to 28x28, divide by 255.",
+  "archive_label_counts": {
+    "Normal": 880,
+    "Bacterial": 1477,
+    "Viral": 900
+  },
+  "metadata_label_records_matched": 3257,
+  "exclusions": {
+    "unreadable_or_unsupported_jpeg": 0,
+    "binary_label_conflict": 0,
+    "exact_internal_input_overlap": 0,
+    "same_binary_label_exact_duplicate_copy": 0
+  },
+  "eligible_subtype_counts": {
+    "Normal": 880,
+    "Bacterial": 1477,
+    "Viral": 900
+  },
+  "eligible_counts": {
+    "normal": 880,
+    "pneumonia": 2377
+  },
+  "ordered_cohort_sha256": "a4f40f890ac53f71aa8a5770da51e0aadc3af39593febc30dd63ad23863f526c",
+  "results": {
+    "Logistic regression": {
+      "threshold": 0.5,
+      "confusion_matrix": [
+        [
+          343,
+          537
+        ],
+        [
+          379,
+          1998
+        ]
+      ],
+      "sensitivity": 0.8405553218342449,
+      "specificity": 0.38977272727272727,
+      "balanced_accuracy": 0.6151640245534861,
+      "roc_auc": 0.666118005889777,
+      "average_precision": 0.8075957683591358,
+      "interval_95": {
+        "sensitivity": [
+          0.8249894825410181,
+          0.854438367690366
+        ],
+        "specificity": [
+          0.3568181818181818,
+          0.421619318181818
+        ],
+        "balanced_accuracy": [
+          0.5972750578460244,
+          0.6326315339713924
+        ]
+      },
+      "subtype_detection": {
+        "Bacterial": {
+          "detected": 1249,
+          "total": 1477
+        },
+        "Viral": {
+          "detected": 749,
+          "total": 900
+        }
+      }
+    },
+    "Small CNN": {
+      "threshold": 0.5,
+      "confusion_matrix": [
+        [
+          315,
+          565
+        ],
+        [
+          320,
+          2057
+        ]
+      ],
+      "sensitivity": 0.8653765250315524,
+      "specificity": 0.35795454545454547,
+      "balanced_accuracy": 0.6116655352430489,
+      "roc_auc": 0.6920153363674608,
+      "average_precision": 0.8376311934090203,
+      "interval_95": {
+        "sensitivity": [
+          0.8519141775347077,
+          0.8788388725283971
+        ],
+        "specificity": [
+          0.32386363636363635,
+          0.39090909090909093
+        ],
+        "balanced_accuracy": [
+          0.5943353204956592,
+          0.6291115077733582
+        ]
+      },
+      "subtype_detection": {
+        "Bacterial": {
+          "detected": 1286,
+          "total": 1477
+        },
+        "Viral": {
+          "detected": 771,
+          "total": 900
+        }
+      }
+    }
+  },
+  "paired_comparison": {
+    "contrast": "Small CNN minus Logistic regression",
+    "balanced_accuracy_difference": -0.0034984893104371695,
+    "paired_interval_95": [
+      -0.0177892241461736,
+      0.011213427926721965
+    ]
+  }
+}

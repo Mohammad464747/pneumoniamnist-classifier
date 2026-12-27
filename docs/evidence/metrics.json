@@ -1,0 +1,211 @@
+{
+  "model_revision": "official-reference-v1",
+  "dataset_md5": "28209eda62fecd6e6a2d98b1501bb15f",
+  "seed": 42,
+  "smoke": false,
+  "threshold": 0.5,
+  "checkpoint": {
+    "epoch": 12,
+    "balanced_accuracy": 0.952230971128609,
+    "images": 516
+  },
+  "threads": 2,
+  "split_counts_normal_then_pneumonia": {
+    "train": [
+      1214,
+      3494
+    ],
+    "val": [
+      135,
+      389
+    ],
+    "test": [
+      234,
+      390
+    ]
+  },
+  "validation_excluded": 8,
+  "training_images_used": 4708,
+  "official_test_images": 624,
+  "test_metrics": {
+    "Logistic regression": {
+      "Balanced accuracy": 0.7987179487179488,
+      "Sensitivity": 0.982051282051282,
+      "Specificity": 0.6153846153846154
+    },
+    "Small CNN": {
+      "Balanced accuracy": 0.8183760683760684,
+      "Sensitivity": 0.9743589743589743,
+      "Specificity": 0.6623931623931624
+    }
+  },
+  "test_confusion_matrices": {
+    "Logistic regression": [
+      [
+        144,
+        90
+      ],
+      [
+        7,
+        383
+      ]
+    ],
+    "Small CNN": [
+      [
+        155,
+        79
+      ],
+      [
+        10,
+        380
+      ]
+    ]
+  },
+  "test_diagnostics": {
+    "Logistic regression": {
+      "balanced_accuracy": 0.7987179487179488,
+      "sensitivity": 0.982051282051282,
+      "specificity": 0.6153846153846154,
+      "roc_auc": 0.9238220468989699,
+      "average_precision": 0.9228421822686753,
+      "brier_score": 0.12372835241942781,
+      "confusion_matrix": [
+        [
+          144,
+          90
+        ],
+        [
+          7,
+          383
+        ]
+      ]
+    },
+    "Small CNN": {
+      "balanced_accuracy": 0.8183760683760684,
+      "sensitivity": 0.9743589743589743,
+      "specificity": 0.6623931623931624,
+      "roc_auc": 0.9251150558842867,
+      "average_precision": 0.9220607697037255,
+      "brier_score": 0.11082846553122137,
+      "confusion_matrix": [
+        [
+          155,
+          79
+        ],
+        [
+          10,
+          380
+        ]
+      ]
+    }
+  },
+  "test_examples": [
+    {
+      "Error": "False positive",
+      "Test index (0-based)": 239,
+      "Dataset label": "Normal",
+      "CNN prediction": "Pneumonia",
+      "CNN P(pneumonia)": 0.5026827454566956,
+      "Logistic prediction": "Pneumonia",
+      "Logistic P(pneumonia)": 0.9075100079682094
+    },
+    {
+      "Error": "False negative",
+      "Test index (0-based)": 17,
+      "Dataset label": "Pneumonia",
+      "CNN prediction": "Normal",
+      "CNN P(pneumonia)": 0.4793497920036316,
+      "Logistic prediction": "Pneumonia",
+      "Logistic P(pneumonia)": 0.8961198719043847
+    }
+  ],
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.547986807211436,
+      "balanced_accuracy": 0.5505395158938466
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.31254920591311425,
+      "balanced_accuracy": 0.9009915427238262
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2025490139081707,
+      "balanced_accuracy": 0.921289005540974
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.172869902221247,
+      "balanced_accuracy": 0.9019247594050743
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.16510656974836235,
+      "balanced_accuracy": 0.9337124526100904
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.14737274536361306,
+      "balanced_accuracy": 0.9469816272965879
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.14624081607733933,
+      "balanced_accuracy": 0.9352580927384077
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.13046710256458646,
+      "balanced_accuracy": 0.9424321959755031
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.12961434662823162,
+      "balanced_accuracy": 0.9376494604841061
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.12483860209217088,
+      "balanced_accuracy": 0.9461358996792067
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.11775002170262341,
+      "balanced_accuracy": 0.9498396033829104
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.1125957977245091,
+      "balanced_accuracy": 0.952230971128609
+    }
+  ],
+  "observed_gap_percentage_points": 1.9658119658119588,
+  "timing_seconds": {
+    "fit_logistic": 0.8556507000002966,
+    "fit_cnn_with_validation": 27.115811499999836,
+    "score_full_test": 0.09242809999977908
+  },
+  "environment": {
+    "python": "3.10.11",
+    "platform": "Windows",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "torch": "2.5.1"
+  },
+  "exact_train_test_matches": 0,
+  "exact_validation_test_matches": 0,
+  "unique_test_images": 621,
+  "unique_test_balanced_accuracy": {
+    "Logistic regression": 0.798648380043729,
+    "Small CNN": 0.8182766845557543
+  },
+  "gap_95_percent_interval_percentage_points": [
+    -0.1341681574239714,
+    4.099582587954681
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "revision": "source-guarded-tta-v1",
+  "code_sha256": "30767ce27482bc24bca646a4fc031899ca135b5b783bd0b6d47965c41690ac0c",
+  "reference_sha256": "06816b96a8151ef1d29474711d4ef78e49071ea82060d8148cdb0f2ac1107d34",
+  "dataset_md5": "28209eda62fecd6e6a2d98b1501bb15f",
+  "threshold": 0.5,
+  "seed": 42,
+  "guard_margin": 0.01,
+  "validation_n": 516,
+  "source_stress_profiles": {
+    "lower_exposure": [
+      1.28,
+      0.85,
+      0.01,
+      0,
+      0,
+      0
+    ],
+    "higher_exposure": [
+      0.79,
+      1.08,
+      0.02,
+      0,
+      0,
+      0
+    ],
+    "lower_contrast": [
+      1,
+      0.72,
+      0.14,
+      0,
+      0,
+      0
+    ],
+    "crop_and_offset": [
+      1.06,
+      1,
+      0,
+      2,
+      1,
+      -1
+    ]
+  },
+  "blend_grid": [
+    0.15,
+    0.3,
+    0.5,
+    0.7
+  ],
+  "selection_rule": "Guard clean sensitivity and specificity and mean stress sensitivity and specificity within 1 point of reference. Rank passing candidates by minimum stress sensitivity, then mean stress balanced accuracy, clean balanced accuracy and smaller blend. If none pass, preserve the closest candidate for exploratory evaluation.",
+  "models": {
+    "Logistic regression": {
+      "reference_validation": {
+        "clean": {
+          "balanced_accuracy": 0.9302420530766988,
+          "sensitivity": 0.979002624671916,
+          "specificity": 0.8814814814814815,
+          "roc_auc": 0.9914260717410324,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              119,
+              16
+            ],
+            [
+              8,
+              373
+            ]
+          ]
+        },
+        "stress": {
+          "lower_exposure": {
+            "balanced_accuracy": 0.9350247885680956,
+            "sensitivity": 0.973753280839895,
+            "specificity": 0.8962962962962963,
+            "roc_auc": 0.9918149120248858,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                121,
+                14
+              ],
+              [
+                10,
+                371
+              ]
+            ]
+          },
+          "higher_exposure": {
+            "balanced_accuracy": 0.9193642461358997,
+            "sensitivity": 0.9868766404199475,
+            "specificity": 0.8518518518518519,
+            "roc_auc": 0.9906872752017108,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                115,
+                20
+              ],
+              [
+                5,
+                376
+              ]
+            ]
+          },
+          "lower_contrast": {
+            "balanced_accuracy": 0.9095654709827938,
+            "sensitivity": 0.989501312335958,
+            "specificity": 0.8296296296296296,
+            "roc_auc": 0.9914260717410324,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                112,
+                23
+              ],
+              [
+                4,
+                377
+              ]
+            ]
+          },
+          "crop_and_offset": {
+            "balanced_accuracy": 0.5566345873432488,
+            "sensitivity": 0.994750656167979,
+            "specificity": 0.11851851851851852,
+            "roc_auc": 0.8956158257995528,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                16,
+                119
+              ],
+              [
+                2,
+                379
+              ]
+            ]
+          }
+        },
+        "stress_min_sensitivity": 0.973753280839895,
+        "stress_mean_sensitivity": 0.9862204724409448,
+        "stress_mean_specificity": 0.674074074074074,
+        "stress_mean_balanced_accuracy": 0.8301472732575095
+      },
+      "candidate": {
+        "group": "mirror",
+        "views": [
+          "mirror"
+        ],
+        "weight": 0.3,
+        "validation": {
+          "clean": {
+            "balanced_accuracy": 0.9376494604841061,
+            "sensitivity": 0.979002624671916,
+            "specificity": 0.8962962962962963,
+            "roc_auc": 0.9905122970739768,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                121,
+                14
+              ],
+              [
+                8,
+                373
+              ]
+            ]
+          },
+          "stress": {
+            "lower_exposure": {
+              "balanced_accuracy": 0.9413531641878099,
+              "sensitivity": 0.979002624671916,
+              "specificity": 0.9037037037037037,
+              "roc_auc": 0.990803927286867,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  122,
+                  13
+                ],
+                [
+                  8,
+                  373
+                ]
+              ]
+            },
+            "higher_exposure": {
+              "balanced_accuracy": 0.9095654709827938,
+              "sensitivity": 0.989501312335958,
+              "specificity": 0.8296296296296296,
+              "roc_auc": 0.9901428988043162,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  112,
+                  23
+                ],
+                [
+                  4,
+                  377
+                ]
+              ]
+            },
+            "lower_contrast": {
+              "balanced_accuracy": 0.8923592884222806,
+              "sensitivity": 0.9921259842519685,
+              "specificity": 0.7925925925925926,
+              "roc_auc": 0.9905122970739768,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  107,
+                  28
+                ],
+                [
+                  3,
+                  378
+                ]
+              ]
+            },
+            "crop_and_offset": {
+              "balanced_accuracy": 0.5751531058617673,
+              "sensitivity": 0.994750656167979,
+              "specificity": 0.15555555555555556,
+              "roc_auc": 0.9190045688733353,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  21,
+                  114
+                ],
+                [
+                  2,
+                  379
+                ]
+              ]
+            }
+          },
+          "stress_min_sensitivity": 0.979002624671916,
+          "stress_mean_sensitivity": 0.9888451443569554,
+          "stress_mean_specificity": 0.6703703703703704,
+          "stress_mean_balanced_accuracy": 0.8296077573636629
+        },
+        "passed_source_guard": true,
+        "passing_configurations": 13
+      },
+      "configurations_evaluated": 24
+    },
+    "Small CNN": {
+      "reference_validation": {
+        "clean": {
+          "balanced_accuracy": 0.952230971128609,
+          "sensitivity": 0.9711286089238845,
+          "specificity": 0.9333333333333333,
+          "roc_auc": 0.9910372314571789,
+          "threshold": 0.5,
+          "confusion_matrix": [
+            [
+              126,
+              9
+            ],
+            [
+              11,
+              370
+            ]
+          ]
+        },
+        "stress": {
+          "lower_exposure": {
+            "balanced_accuracy": 0.9448235637212015,
+            "sensitivity": 0.9711286089238845,
+            "specificity": 0.9185185185185185,
+            "roc_auc": 0.9872654807038009,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                124,
+                11
+              ],
+              [
+                11,
+                370
+              ]
+            ]
+          },
+          "higher_exposure": {
+            "balanced_accuracy": 0.8971420239136775,
+            "sensitivity": 0.9868766404199475,
+            "specificity": 0.8074074074074075,
+            "roc_auc": 0.9851657431709925,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                109,
+                26
+              ],
+              [
+                5,
+                376
+              ]
+            ]
+          },
+          "lower_contrast": {
+            "balanced_accuracy": 0.931554389034704,
+            "sensitivity": 0.9816272965879265,
+            "specificity": 0.8814814814814815,
+            "roc_auc": 0.9907261592300962,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                119,
+                16
+              ],
+              [
+                7,
+                374
+              ]
+            ]
+          },
+          "crop_and_offset": {
+            "balanced_accuracy": 0.5653543307086615,
+            "sensitivity": 0.9973753280839895,
+            "specificity": 0.13333333333333333,
+            "roc_auc": 0.922912413726062,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                18,
+                117
+              ],
+              [
+                1,
+                380
+              ]
+            ]
+          }
+        },
+        "stress_min_sensitivity": 0.9711286089238845,
+        "stress_mean_sensitivity": 0.984251968503937,
+        "stress_mean_specificity": 0.6851851851851852,
+        "stress_mean_balanced_accuracy": 0.8347185768445611
+      },
+      "candidate": {
+        "group": "exposure_pair",
+        "views": [
+          "brighten",
+          "darken"
+        ],
+        "weight": 0.15,
+        "validation": {
+          "clean": {
+            "balanced_accuracy": 0.952230971128609,
+            "sensitivity": 0.9711286089238845,
+            "specificity": 0.9333333333333333,
+            "roc_auc": 0.9910372314571789,
+            "threshold": 0.5,
+            "confusion_matrix": [
+              [
+                126,
+                9
+              ],
+              [
+                11,
+                370
+              ]
+            ]
+          },
+          "stress": {
+            "lower_exposure": {
+              "balanced_accuracy": 0.9448235637212015,
+              "sensitivity": 0.9711286089238845,
+              "specificity": 0.9185185185185185,
+              "roc_auc": 0.9875182268883056,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  124,
+                  11
+                ],
+                [
+                  11,
+                  370
+                ]
+              ]
+            },
+            "higher_exposure": {
+              "balanced_accuracy": 0.9008457276173811,
+              "sensitivity": 0.9868766404199475,
+              "specificity": 0.8148148148148148,
+              "roc_auc": 0.9854768153980752,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  110,
+                  25
+                ],
+                [
+                  5,
+                  376
+                ]
+              ]
+            },
+            "lower_contrast": {
+              "balanced_accuracy": 0.931554389034704,
+              "sensitivity": 0.9816272965879265,
+              "specificity": 0.8814814814814815,
+              "roc_auc": 0.9907844852726743,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  119,
+                  16
+                ],
+                [
+                  7,
+                  374
+                ]
+              ]
+            },
+            "crop_and_offset": {
+              "balanced_accuracy": 0.5653543307086615,
+              "sensitivity": 0.9973753280839895,
+              "specificity": 0.13333333333333333,
+              "roc_auc": 0.9224652473996307,
+              "threshold": 0.5,
+              "confusion_matrix": [
+                [
+                  18,
+                  117
+                ],
+                [
+                  1,
+                  380
+                ]
+              ]
+            }
+          },
+          "stress_min_sensitivity": 0.9711286089238845,
+          "stress_mean_sensitivity": 0.984251968503937,
+          "stress_mean_specificity": 0.687037037037037,
+          "stress_mean_balanced_accuracy": 0.8356445027704871
+        },
+        "passed_source_guard": true,
+        "passing_configurations": 8
+      },
+      "configurations_evaluated": 24
+    }
+  }
+}

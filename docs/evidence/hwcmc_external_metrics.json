@@ -1,0 +1,199 @@
+{
+  "dataset": "HWCMC, Zenodo record 13744272",
+  "doi": "10.5281/zenodo.13744272",
+  "source": "https://zenodo.org/records/13744272",
+  "license": "CC BY 4.0",
+  "provider": "Hainan Women and Children's Medical Center, China",
+  "collection": "July 2016 to February 2023, children aged 0\u201314",
+  "archive_size_bytes": 3776687764,
+  "archive_publisher_md5": "1662b0061221966ab07824ef7a365476",
+  "archive_sha256": "74f37bc2c81242a598976cef2f3321d5301af1c9b7103502c17d1c0b05d9f729",
+  "reference_training_md5": "28209eda62fecd6e6a2d98b1501bb15f",
+  "frozen_model_sha256": "06816b96a8151ef1d29474711d4ef78e49071ea82060d8148cdb0f2ac1107d34",
+  "model_revision": "official-reference-v1",
+  "model_seed": 42,
+  "preprocessing": "Stored PNG pixels, grayscale, center square crop, bicubic resize to 28x28, divide by 255.",
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 42,
+    "unit": "distinct model input within binary class"
+  },
+  "archive_label_counts": {
+    "Bacterial": 1108,
+    "Mixed": 1330,
+    "Mycoplasma": 603,
+    "Normal": 2291,
+    "Viral": 300
+  },
+  "exclusions": {
+    "unreadable_or_unsupported_png": 0,
+    "binary_label_conflict": 0,
+    "exact_internal_input_overlap": 0,
+    "exact_bdcxr_input_overlap": 0,
+    "exact_npa_input_overlap": 0,
+    "same_binary_label_exact_duplicate_copy": 0
+  },
+  "eligible_counts": {
+    "normal": 2291,
+    "pneumonia": 3341
+  },
+  "ordered_cohort_sha256": "7de272773a822688b4f1197c5a51b5c0674b05f3886919a6d235c66bc8a2227a",
+  "bdcxr_cohort_sha256": "a4f40f890ac53f71aa8a5770da51e0aadc3af39593febc30dd63ad23863f526c",
+  "npa_normal_inputs_sha256": "e2632ca3e5a966a4eab9af70cfb7790402e437b3886220dae3bbebd7b16249ad",
+  "results": {
+    "Logistic regression": {
+      "threshold": 0.5,
+      "confusion_matrix": [
+        [
+          1462,
+          829
+        ],
+        [
+          1450,
+          1891
+        ]
+      ],
+      "sensitivity": 0.5659982041304998,
+      "specificity": 0.6381492797904845,
+      "balanced_accuracy": 0.6020737419604922,
+      "roc_auc": 0.640018834027873,
+      "average_precision": 0.7097298639922551,
+      "interval_95": {
+        "sensitivity": [
+          0.5486381322957199,
+          0.5827596527985633
+        ],
+        "specificity": [
+          0.6180707114797032,
+          0.6573548668703623
+        ],
+        "balanced_accuracy": [
+          0.5892092115458758,
+          0.6142228673919038
+        ]
+      },
+      "positive_subgroups": {
+        "Bacterial": {
+          "total": 1108,
+          "detected": 637
+        },
+        "Mixed": {
+          "total": 1330,
+          "detected": 864
+        },
+        "Mycoplasma": {
+          "total": 603,
+          "detected": 236
+        },
+        "Viral": {
+          "total": 300,
+          "detected": 154
+        }
+      },
+      "normal_score_quartiles": [
+        0.042714997375485675,
+        0.24570614466321009,
+        0.7336031731949104
+      ]
+    },
+    "Small CNN": {
+      "threshold": 0.5,
+      "confusion_matrix": [
+        [
+          1572,
+          719
+        ],
+        [
+          1871,
+          1470
+        ]
+      ],
+      "sensitivity": 0.43998802753666566,
+      "specificity": 0.686163247490179,
+      "balanced_accuracy": 0.5630756375134223,
+      "roc_auc": 0.5887792646968716,
+      "average_precision": 0.6763509263912999,
+      "interval_95": {
+        "sensitivity": [
+          0.42262795570188566,
+          0.45615085303801256
+        ],
+        "specificity": [
+          0.6660846791793976,
+          0.7044958533391532
+        ],
+        "balanced_accuracy": [
+          0.5494811088795204,
+          0.575333185005783
+        ]
+      },
+      "positive_subgroups": {
+        "Bacterial": {
+          "total": 1108,
+          "detected": 516
+        },
+        "Mixed": {
+          "total": 1330,
+          "detected": 683
+        },
+        "Mycoplasma": {
+          "total": 603,
+          "detected": 162
+        },
+        "Viral": {
+          "total": 300,
+          "detected": 109
+        }
+      },
+      "normal_score_quartiles": [
+        0.042324209585785866,
+        0.20301799476146698,
+        0.6409070491790771
+      ]
+    }
+  },
+  "paired_comparison": {
+    "contrast": "Small CNN minus Logistic regression",
+    "balanced_accuracy_difference": -0.03899810444706997,
+    "paired_interval_95": [
+      -0.04943055677311009,
+      -0.028677034962754606
+    ]
+  },
+  "comparison": {
+    "Logistic regression": {
+      "hwcmc_correct_normal": 1462,
+      "hwcmc_false_positive": 829,
+      "bdcxr_correct_normal": 343,
+      "bdcxr_false_positive": 537,
+      "specificity_difference": 0.24837655251775725,
+      "specificity_difference_image_bootstrap_95": [
+        0.210009870640054,
+        0.28526365521209474
+      ],
+      "sensitivity_difference_vs_bdcxr": -0.274557117703745,
+      "balanced_accuracy_difference_vs_bdcxr": -0.01309028259299383,
+      "npa_specificity": 0.2,
+      "npa_correct_normal": 25,
+      "npa_false_positive": 100,
+      "specificity_difference_vs_npa": 0.4381492797904845
+    },
+    "Small CNN": {
+      "hwcmc_correct_normal": 1572,
+      "hwcmc_false_positive": 719,
+      "bdcxr_correct_normal": 315,
+      "bdcxr_false_positive": 565,
+      "specificity_difference": 0.3282087020356335,
+      "specificity_difference_image_bootstrap_95": [
+        0.291157816158089,
+        0.3648408917304868
+      ],
+      "sensitivity_difference_vs_bdcxr": -0.4253884974948867,
+      "balanced_accuracy_difference_vs_bdcxr": -0.04858989772962663,
+      "npa_specificity": 0.096,
+      "npa_correct_normal": 12,
+      "npa_false_positive": 113,
+      "specificity_difference_vs_npa": 0.590163247490179
+    }
+  }
+}

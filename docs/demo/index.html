@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d16">
+  <title>Chest X-ray analysis</title>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script defer src="weights.js"></script>
+  <script defer src="inference.js"></script>
+  <script defer src="image-files.js?v=2"></script>
+  <script defer src="explorer.js?v=6"></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <h1>Chest X-ray <span>analysis</span></h1>
+    </header>
+    <div class="workspace">
+      <form class="panel" id="analysis-form" aria-labelledby="image-heading">
+        <h2 id="image-heading">Image</h2>
+        <div class="dropzone" id="dropzone">
+          <img id="preview" alt="Selected chest X-ray" hidden>
+          <label class="picker" for="upload">
+            <span class="upload-prompt" id="upload-prompt">
+              <span class="upload-symbol" aria-hidden="true">↑</span>
+              <strong>Choose an X-ray</strong>
+              <small id="format">JPG, PNG or WebP · up to 10 MB</small>
+            </span>
+            <span class="change-image" id="change-image" hidden>Change image</span>
+            <input id="upload" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+          </label>
+        </div>
+        <button class="primary" id="analyze" type="submit" disabled>Analyze <span aria-hidden="true">↗</span></button>
+        <p id="status" role="status" hidden></p>
+      </form>
+      <section class="panel results-panel" aria-labelledby="results-heading">
+        <h2 id="results-heading">Results</h2>
+        <p class="empty" id="empty-result">Results will appear here.</p>
+        <div id="result" hidden>
+          <dl class="predictions" aria-label="Model predictions">
+            <div><dt>Logistic regression</dt><dd id="logistic"></dd></div>
+            <div><dt>Small CNN</dt><dd id="cnn"></dd></div>
+          </dl>
+          <details id="details">
+            <summary>Prediction details</summary>
+            <dl>
+              <div><dt>Logistic regression score</dt><dd id="logistic-score"></dd></div>
+              <div><dt>Small CNN score</dt><dd id="cnn-score"></dd></div>
+              <div><dt>Decision threshold</dt><dd id="threshold"></dd></div>
+            </dl>
+          </details>
+        </div>
+      </section>
+    </div>
+    <p class="scope">Use a frontal pediatric chest X-ray. For education only. Scores are model outputs.</p>
+    <noscript><p>Enable JavaScript to analyze an image.</p></noscript>
+  </main>
+</body>
+</html>

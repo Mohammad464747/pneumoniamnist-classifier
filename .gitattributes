@@ -1,0 +1,4 @@
+*.pdf binary
+source_contrast_study.py -text
+guarded_tta_study.py -text
+cnn_threshold_study.py -text
